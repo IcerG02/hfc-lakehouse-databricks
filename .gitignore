@@ -1,0 +1,8 @@
+_local/
+dados/
+spark-warehouse/
+metastore_db/
+__pycache__/
+.pytest_cache/
+*.pyc
+derby.log
